@@ -6,3 +6,8 @@ node_modules
 data/boards/
 *.tsbuildinfo
 next-env.d.ts
+
+# Etsy sign-in tokens and the bulk-upload log (local only)
+data/etsy-auth.json
+data/etsy-uploads.json
+data/shopify-uploads.json

@@ -196,6 +196,7 @@ export function ResearchApp() {
             you post your own.
           </p>
         </div>
+        <a href="/upload">Bulk upload to Etsy →</a>
       </header>
 
       <form

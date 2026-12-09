@@ -196,3 +196,8 @@ button.sortbtn.active { color: var(--text); }
 .toast { position: fixed; bottom: 20px; right: 20px; background: var(--text); color: var(--bg); padding: 10px 14px; border-radius: 8px; font-size: 14px; z-index: 60; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .dim { opacity: 0.55; transition: opacity 0.15s; }
+
+/* ---------- bulk upload ---------- */
+a.button { display: inline-block; font-weight: 600; border-radius: 8px; padding: 9px 14px; text-decoration: none; border: 1px solid var(--border); }
+a.button.primary { background: var(--accent); color: var(--accent-contrast); border-color: transparent; padding: 11px 20px; }
+a.button.primary:hover { filter: brightness(1.08); }
