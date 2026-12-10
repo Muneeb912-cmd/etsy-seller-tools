@@ -3,7 +3,34 @@
   "version": "0.1.0",
   "private": true,
   "license": "MIT",
-  "description": "Local competitor and trend research tool for a clothing business (eBay, Etsy; Amazon later via a data provider).",
+  "description": "Open-source Etsy and eBay competitor and trend research for clothing sellers (prices, tags, keywords, colors, sizes), with bulk upload to Etsy drafts and Shopify.",
+  "keywords": [
+    "etsy",
+    "ebay",
+    "shopify",
+    "competitor-research",
+    "etsy-seo",
+    "etsy-tags",
+    "etsy-bulk-upload",
+    "price-research",
+    "clothing",
+    "fashion",
+    "ecommerce",
+    "trend-research",
+    "nextjs"
+  ],
+  "homepage": "https://muneeb912-cmd.github.io/trend-scout/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Muneeb912-cmd/trend-scout.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Muneeb912-cmd/trend-scout/issues"
+  },
+  "author": "Muneeb912-cmd (https://github.com/Muneeb912-cmd)",
+  "engines": {
+    "node": ">=22.12"
+  },
   "scripts": {
     "dev": "next dev -p 3100",
     "build": "next build",

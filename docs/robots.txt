@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muneeb912-cmd.github.io/trend-scout/sitemap.xml

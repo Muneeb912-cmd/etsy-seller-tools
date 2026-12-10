@@ -1,13 +1,38 @@
-# Trend Scout
+# Trend Scout — Etsy & eBay Competitor Research for Clothing Sellers
 
-Local competitor and trend research for a clothing business. Search a product
-("winter coat", "swimsuit", "oversized hoodie") and see what competitors charge,
-how they title and tag listings, and which colors, sizes, materials and patterns
-show up, then export to CSV before posting your own listings.
+[![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Muneeb912-cmd/trend-scout?color=257de0)](https://github.com/Muneeb912-cmd/trend-scout/releases)
+[![CI](https://github.com/Muneeb912-cmd/trend-scout/actions/workflows/ci.yml/badge.svg)](https://github.com/Muneeb912-cmd/trend-scout/actions/workflows/ci.yml)
+[![Website](https://img.shields.io/badge/website-GitHub%20Pages-3b93f0.svg)](https://muneeb912-cmd.github.io/trend-scout/)
+[![Node.js](https://img.shields.io/badge/node-%3E%3D22-16a34a.svg)](package.json)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7c3aed.svg)](CONTRIBUTING.md)
+
+**Free, open-source competitor and trend research for clothing sellers on Etsy, eBay and Shopify.**
+Search a product ("winter coat", "swimsuit", "oversized hoodie") and see what competitors charge,
+how they title and tag their listings, and which colors, sizes, materials and patterns show up.
+Export it to CSV, then bulk upload your own listings as **Etsy drafts** and **Shopify products**.
+It uses only the official eBay Browse API and Etsy Open API v3, with no scraping, and runs on your own computer.
+
+**[Website](https://muneeb912-cmd.github.io/trend-scout/)** · **[Latest release](https://github.com/Muneeb912-cmd/trend-scout/releases/latest)** · **[Changelog](CHANGELOG.md)**
+
+![Trend Scout research dashboard: median price, competitive price band, price distribution and title keywords for "oversized hoodie" (demo data)](docs/assets/dashboard.png)
+
+## Features
+- **Price research:** median price, the middle-half "safe" price band, the premium top 10% and a price distribution chart.
+- **Etsy tag and SEO keyword research:** the seller tags, title keywords and two-word phrases competitors use most.
+- **Product trends:** colors, sizes and fit (plus size, petite, oversized), materials, patterns and the most-favorited listings.
+- **Seasonality:** a Google Trends link on every search.
+- **CSV export and saved research.**
+- **Bulk upload:** Etsy draft listings with photos and size/color variants, plus a Shopify product-import CSV or direct Shopify Admin API upload.
+- **Demo mode:** labeled synthetic data, so you can try it before getting API keys.
 
 ## Run it
 
+Requires Node.js 22 or newer.
+
 ```bash
+git clone https://github.com/Muneeb912-cmd/trend-scout.git
+cd trend-scout
 npm install
 cp .env.example .env.local     # add keys when you have them (optional)
 npm run dev                    # http://localhost:3100
@@ -36,6 +61,8 @@ so you can explore the layout. Keys go in `.env.local`; restart `npm run dev` af
   tool like this). Read them before relying on the tool.
 
 ## Bulk upload: Etsy drafts + Shopify (http://localhost:3100/upload)
+
+![Trend Scout bulk upload page: connect an Etsy shop, choose a batch folder and create Etsy draft listings](docs/assets/bulk-upload.png)
 
 Pick a batch folder (listings CSV + `photos/`). Every product is checked against Etsy's rules, then:
 
@@ -91,5 +118,8 @@ npm run build
 Code map: `src/lib/connectors/` (one file per marketplace + demo), `src/lib/analysis.ts`
 (price stats, keywords, colors...), `src/app/api/` (routes), `src/components/` (UI).
 
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md). Report security issues privately as described in [SECURITY.md](SECURITY.md).
+
 ## License
-[MIT](LICENSE). Not affiliated with eBay, Etsy or Amazon; use their APIs under their own terms.
+[MIT](LICENSE). Not affiliated with eBay, Etsy, Shopify or Amazon; use their APIs under their own terms.
