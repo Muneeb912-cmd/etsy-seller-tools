@@ -1,21 +1,23 @@
-# Trend Scout — Etsy & eBay Competitor Research for Clothing Sellers
+# Etsy Seller Tools — Free Etsy Product Research, Tag Research & Bulk Upload
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/Muneeb912-cmd/trend-scout?color=257de0)](https://github.com/Muneeb912-cmd/trend-scout/releases)
-[![CI](https://github.com/Muneeb912-cmd/trend-scout/actions/workflows/ci.yml/badge.svg)](https://github.com/Muneeb912-cmd/trend-scout/actions/workflows/ci.yml)
-[![Website](https://img.shields.io/badge/website-GitHub%20Pages-3b93f0.svg)](https://muneeb912-cmd.github.io/trend-scout/)
+[![Release](https://img.shields.io/github/v/release/Muneeb912-cmd/etsy-seller-tools?color=257de0)](https://github.com/Muneeb912-cmd/etsy-seller-tools/releases)
+[![CI](https://github.com/Muneeb912-cmd/etsy-seller-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/Muneeb912-cmd/etsy-seller-tools/actions/workflows/ci.yml)
+[![Website](https://img.shields.io/badge/website-GitHub%20Pages-3b93f0.svg)](https://muneeb912-cmd.github.io/etsy-seller-tools/)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D22-16a34a.svg)](package.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7c3aed.svg)](CONTRIBUTING.md)
 
-**Free, open-source competitor and trend research for clothing sellers on Etsy, eBay and Shopify.**
+**Free, open-source Etsy seller tools: Etsy product research, competitor price research, Etsy tag and SEO keyword research, and bulk upload to Etsy drafts and Shopify. Built for clothing sellers.**
 Search a product ("winter coat", "swimsuit", "oversized hoodie") and see what competitors charge,
 how they title and tag their listings, and which colors, sizes, materials and patterns show up.
 Export it to CSV, then bulk upload your own listings as **Etsy drafts** and **Shopify products**.
 It uses only the official eBay Browse API and Etsy Open API v3, with no scraping, and runs on your own computer.
 
-**[Website](https://muneeb912-cmd.github.io/trend-scout/)** · **[Latest release](https://github.com/Muneeb912-cmd/trend-scout/releases/latest)** · **[Changelog](CHANGELOG.md)**
+> Unofficial and open source. Not affiliated with or endorsed by Etsy, eBay or Shopify.
 
-![Trend Scout research dashboard: median price, competitive price band, price distribution and title keywords for "oversized hoodie" (demo data)](docs/assets/dashboard.png)
+**[Website](https://muneeb912-cmd.github.io/etsy-seller-tools/)** · **[Latest release](https://github.com/Muneeb912-cmd/etsy-seller-tools/releases/latest)** · **[Changelog](CHANGELOG.md)**
+
+![Etsy Seller Tools research dashboard: median price, competitive price band, price distribution and title keywords for "oversized hoodie" (demo data)](docs/assets/dashboard.png)
 
 ## Features
 - **Price research:** median price, the middle-half "safe" price band, the premium top 10% and a price distribution chart.
@@ -31,8 +33,8 @@ It uses only the official eBay Browse API and Etsy Open API v3, with no scraping
 Requires Node.js 22 or newer.
 
 ```bash
-git clone https://github.com/Muneeb912-cmd/trend-scout.git
-cd trend-scout
+git clone https://github.com/Muneeb912-cmd/etsy-seller-tools.git
+cd etsy-seller-tools
 npm install
 cp .env.example .env.local     # add keys when you have them (optional)
 npm run dev                    # http://localhost:3100
@@ -62,7 +64,7 @@ so you can explore the layout. Keys go in `.env.local`; restart `npm run dev` af
 
 ## Bulk upload: Etsy drafts + Shopify (http://localhost:3100/upload)
 
-![Trend Scout bulk upload page: connect an Etsy shop, choose a batch folder and create Etsy draft listings](docs/assets/bulk-upload.png)
+![Etsy Seller Tools bulk upload page: connect an Etsy shop, choose a batch folder and create Etsy draft listings](docs/assets/bulk-upload.png)
 
 Pick a batch folder (listings CSV + `photos/`). Every product is checked against Etsy's rules, then:
 

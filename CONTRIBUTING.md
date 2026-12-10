@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping improve Trend Scout.
+Thanks for helping improve Etsy Seller Tools.
 
 ## What makes a good change
 - **Official APIs only.** New data sources use a documented, official API. No scraping.

@@ -18,6 +18,6 @@ labels: bug
 <!-- Paste the marketplace error shown in the app. Remove keys, tokens, shop names and buyer data first. -->
 
 ## Environment
-- Trend Scout version:
+- Etsy Seller Tools version:
 - Node.js version:
 - OS:

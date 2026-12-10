@@ -6,7 +6,7 @@ labels: enhancement
 ---
 
 ## Problem this solves
-<!-- What do you need to know or do as a seller that Trend Scout doesn't help with yet? -->
+<!-- What do you need to know or do as a seller that Etsy Seller Tools doesn't help with yet? -->
 
 ## Proposed feature
 <!-- If it needs a new data source, link its official API docs and terms. -->

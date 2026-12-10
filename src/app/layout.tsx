@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Trend Scout",
+  title: "Etsy Seller Tools",
   description: "Competitor and trend research for clothing sellers",
 };
 

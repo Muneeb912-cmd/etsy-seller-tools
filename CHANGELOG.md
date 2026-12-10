@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to Trend Scout are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [SemVer](https://semver.org/).
+All notable changes to Etsy Seller Tools are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [SemVer](https://semver.org/).
 
 ## [Unreleased]
 
@@ -24,5 +24,5 @@ First public release.
 - No live eBay, Etsy or Shopify call has been made yet. Request shapes follow the official docs and are covered by mocked tests; the first run with real keys is the live check.
 - Amazon is not supported (there is no free official route).
 
-[Unreleased]: https://github.com/Muneeb912-cmd/trend-scout/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/Muneeb912-cmd/trend-scout/releases/tag/v0.1.0
+[Unreleased]: https://github.com/Muneeb912-cmd/etsy-seller-tools/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/Muneeb912-cmd/etsy-seller-tools/releases/tag/v0.1.0

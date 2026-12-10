@@ -1,11 +1,13 @@
 {
-  "name": "trend-scout",
+  "name": "etsy-seller-tools",
   "version": "0.1.0",
   "private": true,
   "license": "MIT",
-  "description": "Open-source Etsy and eBay competitor and trend research for clothing sellers (prices, tags, keywords, colors, sizes), with bulk upload to Etsy drafts and Shopify.",
+  "description": "Free, open-source Etsy seller tools: product research, competitor and tag research for clothing sellers (prices, tags, keywords, colors, sizes), with bulk upload to Etsy drafts and Shopify.",
   "keywords": [
     "etsy",
+    "etsy-seller-tools",
+    "etsy-product-research",
     "ebay",
     "shopify",
     "competitor-research",
@@ -19,13 +21,13 @@
     "trend-research",
     "nextjs"
   ],
-  "homepage": "https://muneeb912-cmd.github.io/trend-scout/",
+  "homepage": "https://muneeb912-cmd.github.io/etsy-seller-tools/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Muneeb912-cmd/trend-scout.git"
+    "url": "git+https://github.com/Muneeb912-cmd/etsy-seller-tools.git"
   },
   "bugs": {
-    "url": "https://github.com/Muneeb912-cmd/trend-scout/issues"
+    "url": "https://github.com/Muneeb912-cmd/etsy-seller-tools/issues"
   },
   "author": "Muneeb912-cmd (https://github.com/Muneeb912-cmd)",
   "engines": {
