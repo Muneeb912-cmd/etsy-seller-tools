@@ -35,6 +35,43 @@ so you can explore the layout. Keys go in `.env.local`; restart `npm run dev` af
 - Both marketplaces have their own API terms (Etsy may require "commercial access" for a
   tool like this). Read them before relying on the tool.
 
+## Bulk upload: Etsy drafts + Shopify (http://localhost:3100/upload)
+
+Pick a batch folder (listings CSV + `photos/`). Every product is checked against Etsy's rules, then:
+
+- **Etsy**: creates **draft** listings (title, description, tags, materials, category, photos in order,
+  and every size/color variant with its own price, SKU and stock). Nothing is published.
+- **Shopify, option A**: downloads a Shopify product-import CSV (no keys needed). Images import only from
+  public links, so upload the photos to Shopify → Content → Files first and paste one file's link.
+- **Shopify, option B**: creates the products directly through the Admin API (draft by default).
+
+Products already sent are remembered (`data/etsy-uploads.json`, `data/shopify-uploads.json`) and skipped on
+re-runs unless you tick "re-create". Endpoints only accept requests from this app's own page.
+
+### Etsy keys
+1. Go to `etsy.com/developers` → Create a new app (Etsy reviews it by hand).
+2. Add the callback URL `http://localhost:3100/api/etsy/callback` to the app.
+3. Put the keystring and shared secret in `.env.local` as `ETSY_KEYSTRING` / `ETSY_SHARED_SECRET`, restart.
+4. On the upload page press **Connect Etsy shop** and approve. Tokens are saved in `data/etsy-auth.json`
+   (git-ignored) and refreshed automatically.
+
+### Shopify keys (option B only)
+Since 2026-01-01 new custom apps can't be created in the Shopify admin; they are made in the Dev Dashboard.
+- **Existing legacy custom app** (made in Shopify admin before 2026): use its Admin API token as
+  `SHOPIFY_ADMIN_TOKEN`, plus `SHOPIFY_STORE_DOMAIN=your-store.myshopify.com`.
+- **Dev Dashboard app**: dev.shopify.com/dashboard → Apps → Create app → Start from Dev Dashboard → on
+  **Versions** set scopes `write_products, read_products, write_files, read_files, read_locations,
+  write_inventory, read_inventory`, leave redirect URLs empty → **Release** → **Install app** on your store →
+  **Settings** → copy Client ID / Client secret into `SHOPIFY_CLIENT_ID` / `SHOPIFY_CLIENT_SECRET`.
+  Shopify only allows this sign-in for stores in the **same organization** as the app (otherwise
+  `shop_not_permitted`); if that's your case, use option A (CSV).
+
+### Verification status
+Etsy and Shopify request shapes were written from Etsy's published OpenAPI spec and shopify.dev (checked
+2026-12-09) and are covered by mocked tests, but no live call has been made yet. The first real run is the
+check; every marketplace error is shown verbatim in the results table. Least-certain parts: Etsy custom
+variation properties 513/514, Shopify staged-upload PUT headers and the scopes the locations query needs.
+
 ## Notes
 - Saved research stores search settings and summary stats only, never individual listings, because
   marketplace data-retention rules haven't been checked. `data/boards/` is git-ignored.
