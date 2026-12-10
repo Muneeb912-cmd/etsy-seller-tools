@@ -117,7 +117,7 @@ export function ResearchApp() {
     const a = document.createElement("a");
     const slug = result.params.query.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
     a.href = URL.createObjectURL(blob);
-    a.download = `trend-scout-${slug || "search"}-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.download = `etsy-seller-tools-${slug || "search"}-${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
     URL.revokeObjectURL(a.href);
   };
@@ -190,7 +190,7 @@ export function ResearchApp() {
     <div className="wrap stack">
       <header className="top">
         <div>
-          <h1>Trend Scout</h1>
+          <h1>Etsy Seller Tools</h1>
           <p className="sub">
             See what competitors charge, how they tag and title listings, and which colors and sizes show up, before
             you post your own.

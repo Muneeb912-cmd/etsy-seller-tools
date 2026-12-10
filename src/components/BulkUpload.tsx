@@ -260,7 +260,7 @@ export function BulkUpload() {
           <h1>Bulk upload to Etsy</h1>
           <p className="sub">Turn a batch folder (listings CSV + photos) into Etsy draft listings, and copy the same products to Shopify. Nothing goes live until you publish it.</p>
         </div>
-        <a href="/">← Trend Scout research</a>
+        <a href="/">← Product research</a>
       </header>
 
       {flash && <div className={flash.kind === "error" ? "error-box" : "banner"} role="status">{flash.text}</div>}

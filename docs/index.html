@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Etsy Seller Tools — Free Etsy Product Research, Tag &amp; Keyword Research and Bulk Upload (Open Source)</title>
+    <meta
+      name="description"
+      content="Free, open-source Etsy seller tools: Etsy product research, competitor price research and Etsy tag and keyword research for clothing sellers. See competitor prices, Etsy tags, title keywords, colors and sizes from the official eBay and Etsy APIs, export to CSV, and bulk upload listings as Etsy drafts and Shopify products."
+    />
+    <meta
+      name="keywords"
+      content="Etsy seller tools, Etsy product research tool, Etsy SEO tool, Etsy keyword tool, Etsy competitor research, Etsy tag research tool, eBay price research, clothing trend research, Etsy bulk upload, Etsy draft listings, Shopify product CSV, Etsy SEO keywords, Etsy Open API v3, eBay Browse API, clothing seller tools, open source Etsy tool"
+    />
+    <meta name="author" content="Muneeb912-cmd" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#0d0f13" />
+    <link rel="canonical" href="https://muneeb912-cmd.github.io/etsy-seller-tools/" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Etsy Seller Tools" />
+    <meta property="og:title" content="Etsy Seller Tools — Free Etsy Product Research, Tag Research &amp; Bulk Upload" />
+    <meta
+      property="og:description"
+      content="See what competitors charge, how they tag and title listings, and which colors and sizes sell. Then bulk upload your own listings as Etsy drafts and Shopify products. Free and open source."
+    />
+    <meta property="og:url" content="https://muneeb912-cmd.github.io/etsy-seller-tools/" />
+    <meta property="og:image" content="https://muneeb912-cmd.github.io/etsy-seller-tools/assets/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Etsy Seller Tools dashboard showing price distribution and title keywords for oversized hoodies" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Etsy Seller Tools — Free Etsy Product Research, Tag Research &amp; Bulk Upload" />
+    <meta
+      name="twitter:description"
+      content="Competitor prices, Etsy tags, keywords, colors and sizes from official APIs, plus bulk upload to Etsy drafts and Shopify. Free and open source."
+    />
+    <meta name="twitter:image" content="https://muneeb912-cmd.github.io/etsy-seller-tools/assets/og-image.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Etsy Seller Tools",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "macOS, Windows, Linux (Node.js)",
+            "description": "Free, open-source Etsy seller tools: product research and competitor research for clothing sellers. Analyzes competitor prices, Etsy tags, title keywords, colors, sizes, materials and patterns from the official eBay and Etsy APIs, exports CSV, and bulk uploads listings as Etsy drafts and Shopify products.",
+            "url": "https://muneeb912-cmd.github.io/etsy-seller-tools/",
+            "downloadUrl": "https://github.com/Muneeb912-cmd/etsy-seller-tools/releases",
+            "softwareVersion": "0.1.0",
+            "license": "https://opensource.org/licenses/MIT",
+            "image": "https://muneeb912-cmd.github.io/etsy-seller-tools/assets/dashboard.png",
+            "screenshot": [
+              "https://muneeb912-cmd.github.io/etsy-seller-tools/assets/dashboard.png",
+              "https://muneeb912-cmd.github.io/etsy-seller-tools/assets/bulk-upload.png"
+            ],
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "author": { "@type": "Person", "name": "Muneeb912-cmd", "url": "https://github.com/Muneeb912-cmd" },
+            "keywords": "Etsy seller tools, Etsy product research, Etsy SEO, Etsy keyword research, Etsy competitor research, Etsy tags, eBay price research, clothing trends, Etsy bulk upload, Shopify CSV"
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "name": "Etsy Seller Tools",
+            "codeRepository": "https://github.com/Muneeb912-cmd/etsy-seller-tools",
+            "programmingLanguage": ["TypeScript", "React", "Next.js"],
+            "license": "https://opensource.org/licenses/MIT",
+            "author": { "@type": "Person", "name": "Muneeb912-cmd", "url": "https://github.com/Muneeb912-cmd" }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is Etsy Seller Tools free?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. Etsy Seller Tools is open source under the MIT License and runs on your own computer. The eBay and Etsy developer keys it uses are also free, though Etsy reviews each app by hand." }
+              },
+              {
+                "@type": "Question",
+                "name": "Does Etsy Seller Tools scrape Etsy or eBay?",
+                "acceptedAnswer": { "@type": "Answer", "text": "No. It only uses the official eBay Browse API and Etsy Open API v3 with your own developer keys. Read each marketplace's API terms before relying on it." }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I try it without API keys?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. With no keys it runs on clearly labeled synthetic demo data, so you can explore the dashboard before applying for keys." }
+              },
+              {
+                "@type": "Question",
+                "name": "Does bulk upload publish my Etsy listings?",
+                "acceptedAnswer": { "@type": "Answer", "text": "No. Bulk upload creates Etsy draft listings with photos and size and color variants. Nothing goes live until you publish it yourself in Etsy." }
+              },
+              {
+                "@type": "Question",
+                "name": "Has it been tested against live Etsy, eBay and Shopify accounts?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Not yet. Version 0.1.0 is covered by automated tests with mocked API responses. The first run with real keys is the live check, and any marketplace error is shown word for word in the app." }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <style>
+      :root {
+        --bg: #0d0f13;
+        --panel: #161a21;
+        --line: #2b3240;
+        --ink: #f3f5f8;
+        --muted: #aab1be;
+        --accent: #3b93f0;
+        --accent-strong: #257de0;
+        --warn: #e8b33a;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+      }
+      a { color: var(--accent); }
+      code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 40px 20px 72px; }
+      nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; }
+      .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: var(--ink); text-decoration: none; }
+      .brand img { width: 32px; height: 32px; }
+      nav .links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; margin-left: 20px; }
+      nav .links a:hover { color: var(--ink); }
+      .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+      h1 { margin: 0 0 16px; font-size: clamp(32px, 5.4vw, 54px); line-height: 1.08; letter-spacing: -0.02em; max-width: 860px; }
+      h1 span { color: var(--accent); }
+      .lead { color: var(--muted); font-size: 18px; max-width: 760px; margin: 0 0 28px; }
+      .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
+      .btn { display: inline-block; padding: 12px 20px; border-radius: 999px; font-weight: 700; font-size: 15px; text-decoration: none; }
+      .btn-primary { background: var(--accent-strong); color: #fff; }
+      .btn-ghost { background: var(--panel); color: var(--ink); border: 1px solid var(--line); }
+      figure { margin: 0 0 56px; }
+      figure img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5); }
+      figcaption { color: var(--muted); font-size: 13px; text-align: center; margin-top: 12px; }
+      h2 { font-size: clamp(24px, 3.4vw, 32px); margin: 0 0 8px; letter-spacing: -0.01em; }
+      .section-lead { color: var(--muted); margin: 0 0 24px; max-width: 720px; }
+      section { margin-bottom: 64px; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+      .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+      .card h3 { margin: 0 0 8px; font-size: 17px; }
+      .card p { margin: 0; color: var(--muted); font-size: 14px; }
+      .split { display: grid; grid-template-columns: 1fr 1.25fr; gap: 32px; align-items: center; }
+      .split ul { padding-left: 20px; color: var(--muted); margin: 0; }
+      .split li { margin-bottom: 8px; }
+      .split li strong { color: var(--ink); }
+      .split img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); }
+      table { width: 100%; border-collapse: collapse; font-size: 14px; }
+      th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+      th { color: var(--muted); font-weight: 600; font-size: 13px; }
+      .table-wrap { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; overflow-x: auto; }
+      pre { background: #000; border: 1px solid var(--line); color: var(--ink); padding: 18px; border-radius: 12px; overflow-x: auto; font-size: 14px; margin: 0 0 12px; }
+      .note { border: 1px solid var(--warn); border-radius: 12px; padding: 14px 18px; color: var(--ink); font-size: 14px; background: rgba(232, 179, 58, 0.06); }
+      details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+      summary { cursor: pointer; font-weight: 700; }
+      details p { color: var(--muted); margin: 10px 0 0; }
+      footer { border-top: 1px solid var(--line); padding-top: 24px; color: var(--muted); font-size: 13px; text-align: center; }
+      footer a { color: var(--ink); }
+      @media (max-width: 760px) {
+        .split { grid-template-columns: 1fr; }
+        nav .links a:not(:last-child) { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <nav aria-label="Main">
+        <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="32" height="32" />Etsy Seller Tools</a>
+        <div class="links">
+          <a href="#features">Features</a>
+          <a href="#bulk-upload">Bulk upload</a>
+          <a href="#quick-start">Quick start</a>
+          <a href="#faq">FAQ</a>
+          <a href="https://github.com/Muneeb912-cmd/etsy-seller-tools">GitHub</a>
+        </div>
+      </nav>
+
+      <header>
+        <div class="eyebrow">Free · Open source · Unofficial, not affiliated with Etsy</div>
+        <h1>Free Etsy seller tools: product research &amp; bulk upload for <span>clothing sellers</span></h1>
+        <p class="lead">
+          Search a product like “oversized hoodie” or “women's swimsuit” and see what competitors charge, how they
+          title and tag their listings, and which colors, sizes, materials and patterns keep showing up. Then bulk
+          upload your own listings as Etsy drafts and Shopify products. Data comes from the official eBay and Etsy
+          APIs, with no scraping.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/Muneeb912-cmd/etsy-seller-tools">View on GitHub</a>
+          <a class="btn btn-ghost" href="https://github.com/Muneeb912-cmd/etsy-seller-tools/releases/latest">Download latest release</a>
+          <a class="btn btn-ghost" href="#quick-start">Quick start</a>
+        </div>
+      </header>
+
+      <figure>
+        <img
+          src="assets/dashboard.png"
+          width="1440"
+          height="1180"
+          alt="Etsy Seller Tools research dashboard for 'oversized hoodie': median price, competitive price band, price distribution chart and title keyword chart"
+        />
+        <figcaption>The research dashboard, shown with the built-in demo data (synthetic, clearly labeled in the app).</figcaption>
+      </figure>
+
+      <section id="features" aria-labelledby="features-title">
+        <h2 id="features-title">Etsy product research and competitor research</h2>
+        <p class="section-lead">Everything you need to price, title and tag a clothing listing, in one search.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>Price research</h3>
+            <p>Median price, the middle-half “safe” price band, the premium top 10% and a price distribution chart across eBay and Etsy listings.</p>
+          </article>
+          <article class="card">
+            <h3>Etsy tag &amp; SEO keyword research</h3>
+            <p>The seller tags competitors use most, plus the title keywords and two-word phrases that repeat beyond your search text.</p>
+          </article>
+          <article class="card">
+            <h3>Colors, sizes &amp; fit</h3>
+            <p>Which colors, sizes (plus size, petite, oversized, unisex), materials and patterns show up in titles and tags.</p>
+          </article>
+          <article class="card">
+            <h3>Most-favorited listings</h3>
+            <p>A rough popularity signal from Etsy favorites, so you can see which styles buyers save.</p>
+          </article>
+          <article class="card">
+            <h3>Seasonality check</h3>
+            <p>Every search links to Google Trends so you can check whether demand for a product is rising or seasonal.</p>
+          </article>
+          <article class="card">
+            <h3>CSV export &amp; saved research</h3>
+            <p>Export listings to a spreadsheet-safe CSV and save research snapshots (settings and summary stats only).</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="bulk-upload" aria-labelledby="bulk-title">
+        <h2 id="bulk-title">Bulk upload to Etsy drafts and Shopify</h2>
+        <p class="section-lead">Turn a folder of listings and photos into ready-to-review listings on both stores.</p>
+        <div class="split">
+          <ul>
+            <li><strong>Checked against Etsy's rules</strong> before anything is sent: title length, tags, materials, category.</li>
+            <li><strong>Etsy draft listings</strong> with photos in order and every size and color variant with its own price, SKU and stock. Nothing is published.</li>
+            <li><strong>Shopify product-import CSV</strong> with no keys needed, or direct creation through the Shopify Admin API (draft by default).</li>
+            <li><strong>No duplicates:</strong> products already sent are remembered and skipped on re-runs.</li>
+          </ul>
+          <img
+            src="assets/bulk-upload.png"
+            width="1440"
+            height="860"
+            loading="lazy"
+            alt="Etsy Seller Tools bulk upload page: connect an Etsy shop, choose a batch folder, set listing details and create Etsy draft listings"
+          />
+        </div>
+      </section>
+
+      <section aria-labelledby="sources-title">
+        <h2 id="sources-title">Data sources</h2>
+        <p class="section-lead">Official APIs only. You bring your own free developer keys.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Source</th><th>What you get</th><th>Access</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>eBay Browse API</td><td>Fixed-price listings: title, price, category, seller</td><td>Free eBay Developers Program keys</td></tr>
+              <tr><td>Etsy Open API v3</td><td>The above plus seller tags, favorites and views</td><td>Etsy-approved developer app</td></tr>
+              <tr><td>Google Trends</td><td>Seasonality, checked by hand</td><td>Link-out on every result</td></tr>
+              <tr><td>Demo data</td><td>Synthetic listings to explore the dashboard</td><td>Built in, no keys</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="quick-start" aria-labelledby="qs-title">
+        <h2 id="qs-title">Quick start</h2>
+        <p class="section-lead">Requires Node.js 22 or newer. Runs locally at <code>http://localhost:3100</code>.</p>
+        <pre><code>git clone https://github.com/Muneeb912-cmd/etsy-seller-tools.git
+cd etsy-seller-tools
+npm install
+cp .env.example .env.local   # add eBay / Etsy / Shopify keys when you have them
+npm run dev</code></pre>
+        <p class="section-lead">
+          With no keys the app runs on labeled demo data. Key setup for eBay, Etsy and Shopify is in the
+          <a href="https://github.com/Muneeb912-cmd/etsy-seller-tools#readme">README</a>.
+        </p>
+        <p class="note">
+          <strong>Early release (v0.1.0).</strong> The eBay, Etsy and Shopify connectors are covered by tests with
+          mocked responses, but no live call has been made yet. Your first search or upload with real keys is the live
+          check, and every marketplace error is shown word for word in the app.
+        </p>
+      </section>
+
+      <section id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">FAQ</h2>
+        <details>
+          <summary>Is Etsy Seller Tools free?</summary>
+          <p>Yes. Etsy Seller Tools is open source under the MIT License and runs on your own computer. The eBay and Etsy developer keys it uses are also free, though Etsy reviews each app by hand.</p>
+        </details>
+        <details>
+          <summary>Does Etsy Seller Tools scrape Etsy or eBay?</summary>
+          <p>No. It only uses the official eBay Browse API and Etsy Open API v3 with your own developer keys. Read each marketplace's API terms before relying on it.</p>
+        </details>
+        <details>
+          <summary>Can I try it without API keys?</summary>
+          <p>Yes. With no keys it runs on clearly labeled synthetic demo data, so you can explore the dashboard before applying for keys.</p>
+        </details>
+        <details>
+          <summary>Does bulk upload publish my Etsy listings?</summary>
+          <p>No. Bulk upload creates Etsy draft listings with photos and size and color variants. Nothing goes live until you publish it yourself in Etsy.</p>
+        </details>
+        <details>
+          <summary>Has it been tested against live Etsy, eBay and Shopify accounts?</summary>
+          <p>Not yet. Version 0.1.0 is covered by automated tests with mocked API responses. The first run with real keys is the live check, and any marketplace error is shown word for word in the app.</p>
+        </details>
+      </section>
+
+      <footer>
+        MIT License © <a href="https://github.com/Muneeb912-cmd">Muneeb912-cmd</a> ·
+        <a href="https://github.com/Muneeb912-cmd/etsy-seller-tools">GitHub Repository</a> ·
+        <a href="https://github.com/Muneeb912-cmd/etsy-seller-tools/releases">Releases</a><br />
+        Not affiliated with Etsy, eBay, Shopify, Amazon or Google. Use their APIs under their own terms.
+        Competitor data is for research; don't copy other sellers' descriptions, photos or designs.
+      </footer>
+    </div>
+  </body>
+</html>
